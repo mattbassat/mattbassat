@@ -1,7 +1,7 @@
 ## Hi there 👋
 
-- Currently working on neural network simulations (computational neuroscience) at NeuroPSI
-- Learning about mean-field (mesoscale) and whole-brain scale modelling
+- Currently doing a doctorate in computational neuroscience at the Institut de Neurosciences des Systèmes (INS), Marseille
+- Focussing on models of slow wave (non-REM) sleep and memory consolidation
 - How to reach me: mattbassat@gmail.com
 
 <!--
